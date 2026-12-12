@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "5858ecd37301c01d",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee9bbde74796892c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e357b2e1cc79799",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NLP/Tokenization.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tokenization"
+            }
+          },
+          {
+            "id": "508a6b1809a48f76",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.13.4"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.13.4"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "767683cb6af3b1df",
+    "type": "split",
+    "children": [
+      {
+        "id": "371cb2b8a0fbe10f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8cf25431d45da351",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7d08abab188f559e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "13f5f50d8e36fbd8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 455.6903190612793
+  },
+  "right": {
+    "id": "9b58f89c018078ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "afd7cef349c4bea0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4eb7d66b5110dba0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "NLP/NLP-interview/3. Transformers.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 3. Transformers"
+            }
+          },
+          {
+            "id": "e867dadc60e47465",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "NLP/Tokenization.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Tokenization"
+            }
+          },
+          {
+            "id": "18a665343d767bec",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d0de623d1e606abb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "NLP/Tokenization.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Tokenization"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "1e357b2e1cc79799",
+  "lastOpenFiles": [
+    "NLP/Encoder.md",
+    "NLP/NLP-interview/Large language models.md",
+    "NLP/NLP-interview/Interpretability.md",
+    "NLP/NLP-interview/Early Attention speed up.md",
+    "NLP/NLP-interview/Attention speed up.md",
+    "NLP/NLP-interview/3. Transformers.md",
+    "NLP/NLP-interview/Math.md",
+    "NLP/course/[C] LLM eval.md",
+    "NLP/Gemini tasks.md",
+    "LLM inference with KV.md",
+    "NLP/Stemming vs Lemmatization. Stopwords.md",
+    "NLP/Tokenization.md",
+    "NLP/Transformer.md",
+    "NLP/Useful links.md",
+    "NLP/Word2Vec.md",
+    "NLP/course/[C] Transformer - Lec 2.md",
+    "NLP/Term Frequency Inverse Document Frequency - TF-IDF.md",
+    "NLP/FastText.md",
+    "NLP/Decoder.md",
+    "NLP/NLP - study plan.md",
+    "NLP/LLM evaluation.md",
+    "NLP/KV cache.md",
+    "NLP/Knowledge Distillation.md",
+    "Pasted image 20260621161345.png",
+    "Pasted image 20260621153241.png",
+    "Pasted image 20260621143701.png",
+    "Pasted image 20260621143654.png",
+    "Pasted image 20260620160705.png",
+    "Pasted image 20260617200456.png",
+    "Pasted image 20260617200443.png",
+    "Pasted image 20260617200437.png",
+    "Pasted image 20260617200409.png",
+    "Pasted image 20260617200333.png",
+    "NLP/NLP-interview/Models variations.md",
+    "NLP/NLP-interview",
+    "draft.md",
+    "Interview questiona.md",
+    "ML",
+    "Untitled 1",
+    "leetcode",
+    "NLP/course",
+    "NLP/RNN",
+    "NLP/sub_notes",
+    "Untitled.base",
+    "NLP/img",
+    "NLP"
+  ]
+}
